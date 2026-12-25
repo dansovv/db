@@ -94,3 +94,6 @@ INSERT INTO readers (full_name, phone_number) VALUES
 DELETE FROM readers WHERE full_name = 'bogdan gabbasov'
 
 
+SELECT
+
+FROM 
